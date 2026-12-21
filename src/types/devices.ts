@@ -1,6 +1,13 @@
 import { EmitterEventPayload } from '@expressms/smartapp-bridge/build/main/types/eventEmitter'
 import { STATUS, StatusResponse } from './bridge'
 
+export interface VibrationStep {
+  /** Duration in whole milliseconds. */
+  period: number
+  /** Vibration intensity from 0 to 1 inclusive. */
+  intensity: number
+}
+
 export type BluetoothErrorCode =
   | 'permission_denied'
   | 'bluetooth_not_found'

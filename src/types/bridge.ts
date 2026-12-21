@@ -18,6 +18,7 @@ export enum METHODS {
   OPEN_GROUP_CHAT = 'open_group_chat',
   OPEN_CONTACT_CARD = 'open_contact_card',
   REQUEST_LOCATION = 'request_location',
+  MOBILE_VIBRATE = 'mobile_vibrate',
   REQUEST_SELF_PROFILE = 'request_self_profile',
   CLOSE_SMART_APP = 'close_smart_app',
   OPEN_FILE = 'open_file',
